@@ -145,7 +145,7 @@ class: code-sm
     {
       "title": "Bootstrap Navbar Components",
       "html" :"<!-- Navbar con brand, toggler e menu responsive -->\r\n<nav class=\"navbar navbar-expand-lg navbar-light bg-light\">\r\n  <!-- Logo\/Brand del sito -->\r\n  <a class=\"navbar-brand\" href=\"#\">Logo Sito<\/a>\r\n\r\n  <!-- Pulsante hamburger per mobile -->\r\n  <button class=\"navbar-toggler\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#navbarMenu\">\r\n    <span class=\"navbar-toggler-icon\"><\/span>\r\n  <\/button>\r\n\r\n  <!-- Menu che collassa su mobile -->\r\n  <div class=\"collapse navbar-collapse\" id=\"navbarMenu\">\r\n    <ul class=\"navbar-nav ms-auto\">\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Home<\/a>\r\n      <\/li>\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Servizi<\/a>\r\n      <\/li>\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Contatti<\/a>\r\n      <\/li>\r\n    <\/ul>\r\n  <\/div>\r\n<\/nav>",
-      "css": "body {}",
+      "css": "",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -179,7 +179,7 @@ class: code-sm
 
 ```html
 <!-- Card singola con immagine e contenuto -->
-<div class="card" style="width: 18rem;">
+<div class="card">
   <!-- Immagine in cima (opzionale) -->
   <img src="immagine-esempio.jpg" class="card-img-top" alt="Descrizione immagine">
 
@@ -197,8 +197,8 @@ class: code-sm
   <input type="hidden" name="data" value='
     {
       "title": "Bootstrap Card Component",
-      "html": "<!-- Card singola con immagine e contenuto -->\r\n<div class=\"card\" style=\"width: 18rem;\">\r\n  <!-- Immagine in cima (opzionale) -->\r\n  <img src=\"https://via.placeholder.com/300x200\" class=\"card-img-top\" alt=\"Descrizione immagine\">\r\n\r\n  <!-- Corpo della card -->\r\n  <div class=\"card-body\">\r\n    <h5 class=\"card-title\">Titolo Card<\/h5>\r\n    <p class=\"card-text\">Testo descrittivo breve e interessante.<\/p>\r\n    <!-- Pulsante di azione -->\r\n    <a href=\"#\" class=\"btn btn-primary\">Scopri di più<\/a>\r\n  <\/div>\r\n<\/div>",
-      "css": "body { padding: 2rem; }",
+      "html": "<div class=\"card\">\r\n  <img src=\"https://placehold.co/300x200\" class=\"card-img-top\" alt=\"Descrizione immagine\">\r\n<div class=\"card-body\">\r\n    <h5 class=\"card-title\">Titolo Card<\/h5>\r\n    <p class=\"card-text\">Testo descrittivo breve e interessante.<\/p>\r\n    <a href=\"#\" class=\"btn btn-primary\">Scopri di piu<\/a>\r\n  <\/div>\r\n<\/div>",
+      "css": ".card { width: 200px } ",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -233,7 +233,7 @@ class: code-sm
 ```html
 <!-- Form responsive con griglia -->
 <form class="row g-3">
-  <!-- Colonna per nome (metà su desktop) -->
+  <!-- Colonna per nome (meta su desktop) -->
   <div class="col-md-6">
     <label for="nomeInput" class="form-label">Nome Completo</label>
     <input type="text" class="form-control" id="nomeInput" placeholder="Inserisci nome">
@@ -256,8 +256,8 @@ class: code-sm
   <input type="hidden" name="data" value='
     {
       "title": "Bootstrap Form Component",
-      "html": "<!-- Form responsive con griglia -->\r\n<form class=\"row g-3\">\r\n  <!-- Colonna per nome (metà su desktop) -->\r\n  <div class=\"col-md-6\">\r\n    <label for=\"nomeInput\" class=\"form-label\">Nome Completo<\/label>\r\n    <input type=\"text\" class=\"form-control\" id=\"nomeInput\" placeholder=\"Inserisci nome\">\r\n  <\/div>\r\n\r\n  <!-- Colonna per email -->\r\n  <div class=\"col-md-6\">\r\n    <label for=\"emailInput\" class=\"form-label\">Email<\/label>\r\n    <input type=\"email\" class=\"form-control\" id=\"emailInput\">\r\n  <\/div>\r\n\r\n  <!-- Pulsante submit a tutta larghezza -->\r\n  <div class=\"col-12\">\r\n    <button type=\"submit\" class=\"btn btn-success\">Invia Messaggio<\/button>\r\n  <\/div>\r\n<\/form>",
-      "css": "body { padding: 2rem; }",
+      "html": "<!-- Form responsive con griglia -->\r\n<form class=\"row g-3\">\r\n  <!-- Colonna per nome (meta su desktop) -->\r\n  <div class=\"col-md-6\">\r\n    <label for=\"nomeInput\" class=\"form-label\">Nome Completo<\/label>\r\n    <input type=\"text\" class=\"form-control\" id=\"nomeInput\" placeholder=\"Inserisci nome\">\r\n  <\/div>\r\n\r\n  <!-- Colonna per email -->\r\n  <div class=\"col-md-6\">\r\n    <label for=\"emailInput\" class=\"form-label\">Email<\/label>\r\n    <input type=\"email\" class=\"form-control\" id=\"emailInput\">\r\n  <\/div>\r\n\r\n  <!-- Pulsante submit a tutta larghezza -->\r\n  <div class=\"col-12\">\r\n    <button type=\"submit\" class=\"btn btn-success\">Invia Messaggio<\/button>\r\n  <\/div>\r\n<\/form>",
+      "css": "",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -307,8 +307,8 @@ class: code-sm
   <input type="hidden" name="data" value='
     {
       "title": "Bootstrap Alert Components",
-      "html": "<!-- Alert di successo, dismissibile -->\r\n<div class=\"alert alert-success alert-dismissible fade show\" role=\"alert\">\r\n  <strong>✓ Operazione completata!<\/strong> Il tuo messaggio è stato inviato.\r\n  <!-- Bottone X per chiudere -->\r\n  <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\"><\/button>\r\n<\/div>\r\n\r\n<!-- Alert di errore semplice -->\r\n<div class=\"alert alert-danger\" role=\"alert\">\r\n  ⚠️ Controlla i campi obbligatori!\r\n<\/div>",
-      "css": "body { padding: 2rem; }",
+      "html": "<!-- Alert di successo, dismissibile -->\r\n<div class=\"alert alert-success alert-dismissible fade show\" role=\"alert\">\r\n  <strong>✓ Operazione completata!<\/strong> Il tuo messaggio e stato inviato.\r\n  <!-- Bottone X per chiudere -->\r\n  <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"alert\"><\/button>\r\n<\/div>\r\n\r\n<!-- Alert di errore semplice -->\r\n<div class=\"alert alert-danger\" role=\"alert\">\r\n  ⚠️ Controlla i campi obbligatori!\r\n<\/div>",
+      "css": "",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -376,7 +376,7 @@ class: code-sm
     {
       "title": "Bootstrap Modal Component",
       "html": "<!-- 1. Trigger (pulsante che apre il modal) -->\r\n<button type=\"button\" class=\"btn btn-primary\" data-bs-toggle=\"modal\" data-bs-target=\"#modalEsempio\">\r\n  Apri Modal\r\n<\/button>\r\n\r\n<!-- 2. Il modal vero e proprio -->\r\n<div class=\"modal fade\" id=\"modalEsempio\" tabindex=\"-1\">\r\n  <div class=\"modal-dialog\">\r\n    <div class=\"modal-content\">\r\n      <!-- Header con titolo e X -->\r\n      <div class=\"modal-header\">\r\n        <h5 class=\"modal-title\">Conferma Azione<\/h5>\r\n        <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"modal\"><\/button>\r\n      <\/div>\r\n\r\n      <!-- Contenuto -->\r\n      <div class=\"modal-body\">\r\n        Sei sicuro di procedere?\r\n      <\/div>\r\n\r\n      <!-- Footer con pulsanti -->\r\n      <div class=\"modal-footer\">\r\n        <button type=\"button\" class=\"btn btn-secondary\" data-bs-dismiss=\"modal\">Annulla<\/button>\r\n        <button type=\"button\" class=\"btn btn-danger\">Conferma<\/button>\r\n      <\/div>\r\n    <\/div>\r\n  <\/div>\r\n<\/div>",
-      "css": "body { padding: 2rem; }",
+      "css": "",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -445,7 +445,7 @@ class: code-sm
   <input type="hidden" name="data" value='
     {
       "title": "Bootstrap Accordion Component",
-      "html": "<!-- Container accordion con ID univoco -->\r\n<div class=\"accordion\" id=\"accordionFAQ\">\r\n  <!-- Prima sezione (aperta di default) -->\r\n  <div class=\"accordion-item\">\r\n    <h2 class=\"accordion-header\">\r\n      <button class=\"accordion-button\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#sezione1\">\r\n        Domanda 1: Cosa è Bootstrap?\r\n      <\/button>\r\n    <\/h2>\r\n    <div id=\"sezione1\" class=\"accordion-collapse collapse show\" data-bs-parent=\"#accordionFAQ\">\r\n      <div class=\"accordion-body\">\r\n        Bootstrap è un framework CSS\/JS per creare siti responsive velocemente.\r\n      <\/div>\r\n    <\/div>\r\n  <\/div>\r\n\r\n  <!-- Seconda sezione (chiusa) -->\r\n  <div class=\"accordion-item\">\r\n    <h2 class=\"accordion-header\">\r\n      <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#sezione2\">\r\n        Domanda 2: Come si installa?\r\n      <\/button>\r\n    <\/h2>\r\n    <div id=\"sezione2\" class=\"accordion-collapse collapse\" data-bs-parent=\"#accordionFAQ\">\r\n      <div class=\"accordion-body\">\r\n        Usa il CDN o scarica i file da getbootstrap.com.\r\n      <\/div>\r\n    <\/div>\r\n  <\/div>\r\n<\/div>",
+      "html": "<!-- Container accordion con ID univoco -->\r\n<div class=\"accordion\" id=\"accordionFAQ\">\r\n  <!-- Prima sezione (aperta di default) -->\r\n  <div class=\"accordion-item\">\r\n    <h2 class=\"accordion-header\">\r\n      <button class=\"accordion-button\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#sezione1\">\r\n        Domanda 1: Cosa e Bootstrap?\r\n      <\/button>\r\n    <\/h2>\r\n    <div id=\"sezione1\" class=\"accordion-collapse collapse show\" data-bs-parent=\"#accordionFAQ\">\r\n      <div class=\"accordion-body\">\r\n        Bootstrap e un framework CSS\/JS per creare siti responsive velocemente.\r\n      <\/div>\r\n    <\/div>\r\n  <\/div>\r\n\r\n  <!-- Seconda sezione (chiusa) -->\r\n  <div class=\"accordion-item\">\r\n    <h2 class=\"accordion-header\">\r\n      <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#sezione2\">\r\n        Domanda 2: Come si installa?\r\n      <\/button>\r\n    <\/h2>\r\n    <div id=\"sezione2\" class=\"accordion-collapse collapse\" data-bs-parent=\"#accordionFAQ\">\r\n      <div class=\"accordion-body\">\r\n        Usa il CDN o scarica i file da getbootstrap.com.\r\n      <\/div>\r\n    <\/div>\r\n  <\/div>\r\n<\/div>",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
@@ -513,7 +513,7 @@ class: code-sm
     {
       "title": "Bootstrap Offcanvas Component",
       "html": "<!-- 1. Trigger (pulsante hamburger) -->\r\n<button class=\"btn btn-primary\" type=\"button\" data-bs-toggle=\"offcanvas\" data-bs-target=\"#offcanvasMenu\">\r\n  ☰ Apri Menu\r\n<\/button>\r\n\r\n<!-- 2. Offcanvas da sinistra -->\r\n<div class=\"offcanvas offcanvas-start\" tabindex=\"-1\" id=\"offcanvasMenu\">\r\n  <div class=\"offcanvas-header\">\r\n    <!-- Titolo e bottone chiude -->\r\n    <h5 class=\"offcanvas-title\">Menu Principale<\/h5>\r\n    <button type=\"button\" class=\"btn-close\" data-bs-dismiss=\"offcanvas\"><\/button>\r\n  <\/div>\r\n\r\n  <div class=\"offcanvas-body\">\r\n    <!-- Contenuto: lista nav -->\r\n    <ul class=\"nav nav-pills flex-column\">\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Home<\/a>\r\n      <\/li>\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Profilo<\/a>\r\n      <\/li>\r\n      <li class=\"nav-item\">\r\n        <a class=\"nav-link\" href=\"#\">Impostazioni<\/a>\r\n      <\/li>\r\n    <\/ul>\r\n  <\/div>\r\n<\/div>",
-      "css": "body { padding: 2rem; }",
+      "css": "",
       "css_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
       "js_external": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     }
