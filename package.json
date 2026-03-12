@@ -1,0 +1,16 @@
+{
+  "packageManager": "pnpm@10.9.0",
+  "name": "lc-htmlcss-bootstrap-components",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^51.6.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest"
+  }
+}
